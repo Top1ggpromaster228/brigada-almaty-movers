@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">Бригада — Грузчики и переезды в Алматы 24/7</title>
+  <meta name="description" content="Услуги грузчиков в Алматы: погрузка, разгрузка, квартирные и офисные переезды, подъём стройматериалов, вывоз мусора, любая неквалифицированная работа. Круглосуточно, цена договорная.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Бригада — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name" data-i18n="brand.name">Бригада</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#calculator" data-i18n="nav.builder">Подбор бригады</a>
+        <a href="#services" data-i18n="nav.services">Услуги</a>
+        <a href="#fleet" data-i18n="nav.fleet">Автопарк</a>
+        <a href="#process" data-i18n="nav.process">Как работаем</a>
+        <a href="#faq" data-i18n="nav.faq">Вопросы</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-controls">
+          <div class="lang-switch" role="group" aria-label="Язык сайта">
+            <button type="button" class="ctrl-btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+            <button type="button" class="ctrl-btn" data-lang="kk" aria-pressed="false">KZ</button>
+          </div>
+          <button type="button" class="ctrl-btn theme-toggle" id="themeToggle" aria-pressed="false" data-i18n="theme.toDark">Тёмная</button>
+        </div>
+        <a href="tel:+77781091576" class="header-phone">+7 (778) 109-15-76</a>
+      </div>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="mobile-controls">
+        <div class="lang-switch" role="group" aria-label="Язык сайта">
+          <button type="button" class="ctrl-btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" class="ctrl-btn" data-lang="kk" aria-pressed="false">KZ</button>
+        </div>
+        <button type="button" class="ctrl-btn theme-toggle" id="themeToggleMobile" aria-pressed="false" data-i18n="theme.toDark">Тёмная</button>
+      </div>
+      <a href="#calculator" data-i18n="nav.builder">Подбор бригады</a>
+      <a href="#services" data-i18n="nav.services">Услуги</a>
+      <a href="#fleet" data-i18n="nav.fleet">Автопарк</a>
+      <a href="#process" data-i18n="nav.process">Как работаем</a>
+      <a href="#faq" data-i18n="nav.faq">Вопросы</a>
+      <a href="tel:+77781091576" class="mobile-nav-phone">+7 (778) 109-15-76</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-location" data-i18n="hero.location">Алматы · круглосуточное обслуживание и срочный выезд</p>
+          <h1 data-i18n="hero.title">Услуги грузчиков в Алматы 24/7 — от переезда до любых подсобных работ</h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Большой штат опытных сотрудников и проверенный автопарк. Выполняем погрузку-разгрузку, подъём стройматериалов, переезды, сборку мебели и любую неквалифицированную работу. Работаем с физлицами и по безналу.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#calculator" class="btn btn-primary" data-i18n="hero.ctaPrimary">Подобрать бригаду</a>
+            <a href="https://wa.me/77781091576" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="hero.ctaWhatsapp">Написать в WhatsApp</a>
+          </div>
+
+          <dl class="hero-facts">
+            <div class="fact-item">
+              <dt data-i18n="hero.fact1Label">Выезд бригады</dt>
+              <dd data-i18n="hero.fact1Value">Срочный выезд 24/7</dd>
+            </div>
+            <div class="fact-item">
+              <dt data-i18n="hero.fact2Label">Стоимость</dt>
+              <dd data-i18n="hero.fact2Value">Цена договорная</dd>
+            </div>
+            <div class="fact-item">
+              <dt data-i18n="hero.fact3Label">Оплата</dt>
+              <dd data-i18n="hero.fact3Value">Наличные, Kaspi, безнал</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="calculator-card" id="calculator" aria-labelledby="calcTitle">
+          <div class="calc-header">
+            <h2 id="calcTitle" data-i18n="builder.title">Подбор бригады под задачу</h2>
+            <span class="calc-badge" data-i18n="common.negotiable">Цена договорная</span>
+          </div>
+
+          <form id="calcForm" class="calc-form">
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <label for="moversRange" data-i18n="builder.moversLabel">Сколько нужно грузчиков</label>
+                <strong id="moversValue" class="calc-readout">2 человека</strong>
+              </div>
+              <input type="range" id="moversRange" min="1" max="8" value="2" step="1">
+              <div class="range-scale" aria-hidden="true">
+                <span>1</span><span>2</span><span>4</span><span>6</span><span>8</span>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <label for="hoursRange" data-i18n="builder.hoursLabel">Ориентировочное время</label>
+                <strong id="hoursValue" class="calc-readout">2 часа</strong>
+              </div>
+              <input type="range" id="hoursRange" min="2" max="10" value="2" step="1">
+              <div class="range-scale" aria-hidden="true">
+                <span>2</span><span>4</span><span>6</span><span>8</span><span>10</span>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-label" data-i18n="builder.vehicleLabel">Транспорт</span>
+              <div class="vehicle-pills" role="radiogroup" aria-label="Выбор транспорта">
+                <label class="pill-option">
+                  <input type="radio" name="vehicle" value="none" checked>
+                  <span data-i18n="vehicle.none">Без машины</span>
+                </label>
+                <label class="pill-option">
+                  <input type="radio" name="vehicle" value="gazel3">
+                  <span data-i18n="vehicle.gazel3">Газель 3м</span>
+                </label>
+                <label class="pill-option">
+                  <input type="radio" name="vehicle" value="gazel4">
+                  <span data-i18n="vehicle.gazel4">Газель 4м</span>
+                </label>
+                <label class="pill-option">
+                  <input type="radio" name="vehicle" value="merc3t">
+                  <span data-i18n="vehicle.merc3t">3 тонны</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-label" data-i18n="builder.extrasLabel">Какие задачи нужно выполнить</span>
+              <div class="extras-list">
+                <label class="check-option">
+                  <input type="checkbox" id="optAssembly">
+                  <span data-i18n="extra.assembly">Мебельщики (сборка / разборка)</span>
+                </label>
+                <label class="check-option">
+                  <input type="checkbox" id="optPacking">
+                  <span data-i18n="extra.packing">Упаковщики и упаковка вещей</span>
+                </label>
+                <label class="check-option">
+                  <input type="checkbox" id="optLift">
+                  <span data-i18n="extra.lift">Подъём стройматериалов / подсобные работы</span>
+                </label>
+                <label class="check-option">
+                  <input type="checkbox" id="optRigging">
+                  <span data-i18n="extra.rigging">Тяжёлое оборудование / такелаж</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="calc-summary">
+              <div class="summary-total">
+                <span data-i18n="builder.summaryLabel">Стоимость работ</span>
+                <strong id="totalPrice" data-i18n="common.negotiable">Цена договорная</strong>
+              </div>
+              <p id="summaryBreakdown" class="summary-breakdown">2 грузчика · ~2 ч · без машины</p>
+              <p class="summary-note" data-i18n="builder.summaryNote">Назовём точную сумму по телефону или по фото за 2 минуты — без переплат и наценок посредников.</p>
+            </div>
+
+            <div class="booking-row">
+              <label for="phoneInput" class="sr-only" data-i18n="builder.phoneLabel">Номер телефона для заказа</label>
+              <input type="tel" id="phoneInput" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+              <button type="submit" class="btn btn-primary" data-i18n="builder.submitBtn">Узнать цену</button>
+            </div>
+            <a id="waBuilderLink" href="https://wa.me/77781091576" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full" data-i18n="builder.waBtn">Отправить этот подбор в WhatsApp</a>
+            <p id="bookingStatus" class="booking-status" role="status" aria-live="polite"></p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="services.title">Услуги и направления работы</h2>
+          <p data-i18n="services.subtitle">Работаем напрямую, без посредников. Стоимость договорная — честно оцениваем объём под вашу задачу.</p>
+        </div>
+
+        <div class="tariff-table" role="region" aria-label="Список услуг">
+          <div class="tariff-row tariff-row-head" aria-hidden="true">
+            <span data-i18n="services.colService">Услуга</span>
+            <span data-i18n="services.colDetails">Что входит</span>
+            <span data-i18n="services.colPrice">Условия</span>
+            <span></span>
+          </div>
+
+          <article class="tariff-row">
+            <div class="tariff-title">
+              <h3 data-i18n="svc.loading.title">Погрузка, разгрузка и подъём на этаж</h3>
+              <p class="tariff-tag" data-i18n="svc.loading.tag">Срочный выезд 24/7</p>
+            </div>
+            <p class="tariff-desc" data-i18n="svc.loading.desc">Подъём стройматериалов, оборудования и мебели на любой этаж, разгрузка фур, машин и контейнеров.</p>
+            <div class="tariff-price" data-i18n="common.negotiable">Цена договорная</div>
+            <button type="button" class="btn-link" data-preset="movers" data-i18n="services.pickBtn">Выбрать для заявки</button>
+          </article>
+
+          <article class="tariff-row">
+            <div class="tariff-title">
+              <h3 data-i18n="svc.moving.title">Квартирные и офисные переезды</h3>
+              <p class="tariff-tag" data-i18n="svc.moving.tag">Под ключ</p>
+            </div>
+            <p class="tariff-desc" data-i18n="svc.moving.desc">Полная организация переезда: вынос, погрузка, грузоперевозка по Алматы и расстановка на новом месте.</p>
+            <div class="tariff-price" data-i18n="common.negotiable">Цена договорная</div>
+            <button type="button" class="btn-link" data-preset="apartment" data-i18n="services.pickBtn">Выбрать для заявки</button>
+          </article>
+
+          <article class="tariff-row">
+            <div class="tariff-title">
+              <h3 data-i18n="svc.furniture.title">Мебельщики и упаковщики</h3>
+              <p class="tariff-tag" data-i18n="svc.furniture.tag">Со своим инструментом</p>
+            </div>
+            <p class="tariff-desc" data-i18n="svc.furniture.desc">Профессиональная разборка и сборка мебели, бережная упаковка техники, зеркал и хрупких вещей.</p>
+            <div class="tariff-price" data-i18n="common.negotiable">Цена договорная</div>
+            <button type="button" class="btn-link" data-preset="assembly" data-i18n="services.pickBtn">Выбрать для заявки</button>
+          </article>
+
+          <article class="tariff-row">
+            <div class="tariff-title">
+              <h3 data-i18n="svc.cargo.title">Грузоперевозки и такелаж</h3>
+              <p class="tariff-tag" data-i18n="svc.cargo.tag">Любой тоннаж</p>
+            </div>
+            <p class="tariff-desc" data-i18n="svc.cargo.desc">Подача Газелей и фургонов 3–5 тонн, перевозка сейфов, пианино, торгового и промышленного оборудования.</p>
+            <div class="tariff-price" data-i18n="common.negotiable">Цена договорная</div>
+            <button type="button" class="btn-link" data-preset="rigging" data-i18n="services.pickBtn">Выбрать для заявки</button>
+          </article>
+
+          <article class="tariff-row">
+            <div class="tariff-title">
+              <h3 data-i18n="svc.unskilled.title">Любая неквалифицированная работа</h3>
+              <p class="tariff-tag" data-i18n="svc.unskilled.tag">Разнорабочие на объект</p>
+            </div>
+            <p class="tariff-desc" data-i18n="svc.unskilled.desc">Наши парни готовы выполнить любые подсобные задачи: расчистка участка, уборка склада, демонтаж, перенос тяжестей.</p>
+            <div class="tariff-price" data-i18n="common.negotiable">Цена договорная</div>
+            <button type="button" class="btn-link" data-preset="unskilled" data-i18n="services.pickBtn">Выбрать для заявки</button>
+          </article>
+
+          <article class="tariff-row">
+            <div class="tariff-title">
+              <h3 data-i18n="svc.debris.title">Вывоз мусора</h3>
+              <p class="tariff-tag" data-i18n="svc.debris.tag">С погрузкой</p>
+            </div>
+            <p class="tariff-desc" data-i18n="svc.debris.desc">Сбор в мешки, спуск с этажа и вывоз строительного, бытового мусора и старой мебели.</p>
+            <div class="tariff-price" data-i18n="common.negotiable">Цена договорная</div>
+            <button type="button" class="btn-link" data-preset="debris" data-i18n="services.pickBtn">Выбрать для заявки</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="fleet">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="fleet.title">Собственный автопарк по Алматы</h2>
+          <p data-i18n="fleet.subtitle">Чистые фургоны с креплениями для мебели. Подаём машину вместе с бригадой.</p>
+        </div>
+
+        <div class="fleet-layout">
+          <div class="fleet-tabs" role="tablist" aria-label="Выбор автомобиля">
+            <button type="button" class="fleet-tab is-active" role="tab" aria-selected="true" data-fleet="gazel3">
+              <span class="fleet-tab-name" data-i18n="fleet.tab.gazel3.name">Газель 3 м</span>
+              <span class="fleet-tab-meta" data-i18n="fleet.tab.gazel3.meta">9 м³ · до 1,5 т · цена договорная</span>
+            </button>
+            <button type="button" class="fleet-tab" role="tab" aria-selected="false" data-fleet="gazel4">
+              <span class="fleet-tab-name" data-i18n="fleet.tab.gazel4.name">Газель 4 м (удлинённая)</span>
+              <span class="fleet-tab-meta" data-i18n="fleet.tab.gazel4.meta">16 м³ · до 1,5 т · цена договорная</span>
+            </button>
+            <button type="button" class="fleet-tab" role="tab" aria-selected="false" data-fleet="merc3t">
+              <span class="fleet-tab-name" data-i18n="fleet.tab.merc3t.name">Mercedes / Ивеко 3 тонны</span>
+              <span class="fleet-tab-meta" data-i18n="fleet.tab.merc3t.meta">20 м³ · до 3 т · цена договорная</span>
+            </button>
+            <button type="button" class="fleet-tab" role="tab" aria-selected="false" data-fleet="fura5t">
+              <span class="fleet-tab-name" data-i18n="fleet.tab.fura5t.name">Фургон 5 тонн</span>
+              <span class="fleet-tab-meta" data-i18n="fleet.tab.fura5t.meta">24 м³ · до 5 т · цена договорная</span>
+            </button>
+          </div>
+
+          <div class="fleet-detail" id="fleetDetail" role="tabpanel">
+            <div class="fleet-detail-top">
+              <div>
+                <h3 id="fleetTitle">Газель 3 метра (стандарт)</h3>
+                <p id="fleetBestFor" class="fleet-best">Подходит для перевозки 1-комнатной квартиры, дивана, холодильника или вывоза небольшого объёма вещей.</p>
+              </div>
+              <div class="fleet-rate-box">
+                <strong id="fleetRate" data-i18n="common.negotiable">Цена договорная</strong>
+                <span id="fleetMin" data-i18n="fleet.dispatch">Срочная подача 24/7</span>
+              </div>
+            </div>
+
+            <dl class="fleet-specs">
+              <div>
+                <dt data-i18n="fleet.specLength">Длина кузова</dt>
+                <dd id="specLength">3,2 м</dd>
+              </div>
+              <div>
+                <dt data-i18n="fleet.specWidth">Ширина</dt>
+                <dd id="specWidth">1,9 м</dd>
+              </div>
+              <div>
+                <dt data-i18n="fleet.specHeight">Высота</dt>
+                <dd id="specHeight">1,6 м</dd>
+              </div>
+              <div>
+                <dt data-i18n="fleet.specVolume">Объём</dt>
+                <dd id="specVolume">9 м³</dd>
+              </div>
+              <div>
+                <dt data-i18n="fleet.specPayload">Грузоподъёмность</dt>
+                <dd id="specPayload">1 500 кг</dd>
+              </div>
+            </dl>
+
+            <div class="fleet-actions">
+              <button type="button" class="btn btn-primary" id="fleetSelectBtn" data-i18n="fleet.selectBtn">Подставить эту машину в заявку</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="standards">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="standards.title">Почему выбирают нас</h2>
+          <p data-i18n="standards.subtitle">Большой штат сотрудников, многолетний опыт и сотни довольных заказчиков по всему Алматы.</p>
+        </div>
+
+        <div class="standards-grid">
+          <div class="standard-item">
+            <h3 data-i18n="std.1.title">Большой штат и срочный выезд</h3>
+            <p data-i18n="std.1.desc">Выделяем нужное количество опытных сотрудников под задачу любого масштаба. Работаем круглосуточно без выходных и оперативно выезжаем по звонку.</p>
+          </div>
+          <div class="standard-item">
+            <h3 data-i18n="std.2.title">Любая неквалифицированная работа</h3>
+            <p data-i18n="std.2.desc">Помимо переездов, наши парни готовы выполнить любые подсобные задачи: перенос, уборка, погрузка, подъём стройматериалов и помощь на объекте.</p>
+          </div>
+          <div class="standard-item">
+            <h3 data-i18n="std.3.title">Грузчики по безналу и за наличные</h3>
+            <p data-i18n="std.3.desc">Предоставляем грузчиков компаниям по безналичному расчёту с документами, а также принимаем наличные и Kaspi-перевод.</p>
+          </div>
+          <div class="standard-item">
+            <h3 data-i18n="std.4.title">Всегда на связи 24/7</h3>
+            <p data-i18n="std.4.desc">Готовы проконсультировать вас по любому вопросу — подскажем, сколько человек и какая машина подойдут лучше всего.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="process.title">Как проходит выезд</h2>
+          <p data-i18n="process.subtitle">От звонка до завершения работы — в четыре понятных шага.</p>
+        </div>
+
+        <ol class="process-list">
+          <li>
+            <span class="step-num">01</span>
+            <h3 data-i18n="proc.1.title">Консультация и оценка</h3>
+            <p data-i18n="proc.1.desc">Вы звоните, пишете в WhatsApp или оставляете подбор на сайте. Обсуждаем задачу, этажность и объём — сразу договариваемся о стоимости.</p>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <h3 data-i18n="proc.2.title">Подбор бригады</h3>
+            <p data-i18n="proc.2.desc">Назначаем нужное количество человек и подходящий по кубатуре фургон с инструментами и ремнями.</p>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <h3 data-i18n="proc.3.title">Оперативный выезд</h3>
+            <p data-i18n="proc.3.desc">Бригада приезжает точно ко времени или срочно выезжает в любой район Алматы 24/7.</p>
+          </li>
+          <li>
+            <span class="step-num">04</span>
+            <h3 data-i18n="proc.4.title">Оплата после работы</h3>
+            <p data-i18n="proc.4.desc">Вы принимаете выполненную работу и оплачиваете удобным способом: наличными, Kaspi или по безналу.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-head">
+          <h2 data-i18n="faq.title">Частые вопросы</h2>
+          <p data-i18n="faq.subtitle">Коротко о том, что обычно уточняют перед заказом.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq.1.q">Как формируется цена?</summary>
+            <p data-i18n="faq.1.a">Цена договорная и зависит от объёма груза, этажности, наличия лифта, сложности работ и необходимости транспорта. Мы всегда называем стоимость заранее по телефону или по фото в WhatsApp.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.2.q">Можно ли заказать грузчиков по безналичному расчёту?</summary>
+            <p data-i18n="faq.2.a">Да, мы работаем как с частными заказчиками, так и с организациями по безналичному расчёту с оформлением закрывающих документов.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.3.q">Берётесь ли вы за подъём стройматериалов и подсобные работы?</summary>
+            <p data-i18n="faq.3.a">Да, поднимаем стройматериалы, оборудование и мебель на любой этаж, а также выполняем любую неквалифицированную работу на объектах, складах и участках.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.4.q">Работаете ли вы ночью и в выходные?</summary>
+            <p data-i18n="faq.4.a">Да, обслуживаем круглосуточно 24/7 без выходных и праздников. Возможен срочный выезд в любое время суток.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <div>
+          <h2 data-i18n="cta.title">Всегда на связи — готовы проконсультировать по любому вопросу</h2>
+          <p data-i18n="cta.subtitle">Звоните прямо сейчас: подберём бригаду, сориентируем по условиям и договоримся о честной цене. Мы рады помочь!</p>
+        </div>
+        <div class="cta-band-actions">
+          <a href="tel:+77781091576" class="btn btn-cta-light">+7 (778) 109-15-76</a>
+          <a href="https://wa.me/77781091576" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-dark">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <div class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name" data-i18n="brand.name">Бригада</span>
+        </div>
+        <p data-i18n="footer.desc">Услуги грузчиков, переезды, подъём стройматериалов и любые подсобные работы в Алматы. Круглосуточно 24/7, цена договорная.</p>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer.navTitle">Навигация</h3>
+        <ul>
+          <li><a href="#calculator" data-i18n="nav.builder">Подбор бригады</a></li>
+          <li><a href="#services" data-i18n="nav.services">Услуги</a></li>
+          <li><a href="#fleet" data-i18n="nav.fleet">Автопарк</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">Вопросы и ответы</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer.contactsTitle">Контакты</h3>
+        <ul>
+          <li><a href="tel:+77781091576">+7 (778) 109-15-76</a></li>
+          <li><a href="https://wa.me/77781091576" target="_blank" rel="noopener noreferrer" data-i18n="footer.wa">WhatsApp-консультация</a></li>
+          <li data-i18n="footer.city">г. Алматы, круглосуточный выезд</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span data-i18n="footer.copy">© 2026 Бригада Алматы</span>
+      <span data-i18n="footer.pay">Наличный и безналичный расчёт · Цена договорная</span>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar" aria-label="Быстрая связь">
+    <a href="tel:+77781091576" class="btn btn-primary" data-i18n="mobile.call">Позвонить</a>
+    <a href="https://wa.me/77781091576" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
