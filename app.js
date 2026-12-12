@@ -13,7 +13,7 @@
       'theme.toDark': 'Тёмная',
       'theme.toLight': 'Светлая',
       'common.negotiable': 'Цена договорная',
-      'hero.location': 'Алматы · круглосуточное обслуживание и срочный выезд',
+      'hero.location': 'Алматы и межгород по Казахстану · круглосуточно 24/7',
       'hero.title': 'Услуги грузчиков в Алматы 24/7 — от переезда до любых подсобных работ',
       'hero.lead': 'Большой штат опытных сотрудников и проверенный автопарк. Выполняем погрузку-разгрузку, подъём стройматериалов, переезды, сборку мебели и любую неквалифицированную работу. Работаем с физлицами и по безналу.',
       'hero.ctaPrimary': 'Подобрать бригаду',
@@ -41,6 +41,7 @@
       'extra.packing': 'Упаковщики и упаковка вещей',
       'extra.lift': 'Подъём стройматериалов / подсобные работы',
       'extra.rigging': 'Тяжёлое оборудование / такелаж',
+      'extra.intercity': 'Перевозка межгород (по Казахстану)',
       'services.title': 'Услуги и направления работы',
       'services.subtitle': 'Работаем напрямую, без посредников. Подберём бригаду и транспорт под любую задачу.',
       'services.colService': 'Услуга',
@@ -55,9 +56,9 @@
       'svc.furniture.title': 'Мебельщики и упаковщики',
       'svc.furniture.tag': 'Со своим инструментом',
       'svc.furniture.desc': 'Профессиональная разборка и сборка мебели, бережная упаковка техники, зеркал и хрупких вещей.',
-      'svc.cargo.title': 'Грузоперевозки и такелаж',
-      'svc.cargo.tag': 'Любой тоннаж',
-      'svc.cargo.desc': 'Подача Газелей и фургонов 3–5 тонн, перевозка сейфов, пианино, торгового и промышленного оборудования.',
+      'svc.cargo.title': 'Грузоперевозки (город, межгород) и такелаж',
+      'svc.cargo.tag': 'По Алматы и всему Казахстану',
+      'svc.cargo.desc': 'Подача Газелей и фургонов 3–5 тонн по Алматы и межгороду, перевозка сейфов, пианино, торгового и промышленного оборудования.',
       'svc.unskilled.title': 'Любая неквалифицированная работа',
       'svc.unskilled.tag': 'Разнорабочие на объект',
       'svc.unskilled.desc': 'Наши парни готовы выполнить любые подсобные задачи: расчистка участка, уборка склада, демонтаж, перенос тяжестей.',
@@ -65,7 +66,7 @@
       'svc.debris.tag': 'С погрузкой',
       'svc.debris.desc': 'Сбор в мешки, спуск с этажа и вывоз строительного, бытового мусора и старой мебели.',
       'fleet.title': 'Собственный автопарк по Алматы',
-      'fleet.subtitle': 'Чистые фургоны с креплениями для мебели. Подаём машину вместе с бригадой.',
+      'fleet.subtitle': 'Чистые фургоны с креплениями для мебели по Алматы и межгороду. Подаём машину вместе с бригадой.',
       'fleet.tab.gazel3.name': 'Газель 3 м',
       'fleet.tab.gazel3.meta': '9 м³ · до 1,5 т',
       'fleet.tab.gazel4.name': 'Газель 4 м (удлинённая)',
@@ -117,7 +118,7 @@
       'footer.navTitle': 'Навигация',
       'footer.contactsTitle': 'Контакты',
       'footer.wa': 'WhatsApp-консультация',
-      'footer.city': 'г. Алматы, круглосуточный выезд',
+      'footer.city': 'г. Алматы и межгород по РК, выезд 24/7',
       'footer.copy': '© 2026 Бригада Алматы',
       'footer.pay': 'Наличный и безналичный расчёт · Работаем 24/7',
       'mobile.call': 'Позвонить',
@@ -135,7 +136,7 @@
       'theme.toDark': 'Қараңғы',
       'theme.toLight': 'Жарық',
       'common.negotiable': 'Бағасы келісімді',
-      'hero.location': 'Алматы · тәулік бойы қызмет көрсету және жедел шығу',
+      'hero.location': 'Алматы және Қазақстан бойынша қалааралық · тәулік бойы 24/7',
       'hero.title': 'Алматыда жүк тиеушілер қызметі 24/7 — көшіруден бастап кез келген қосалқы жұмысқа дейін',
       'hero.lead': 'Тәжірибелі қызметкерлердің үлкен штаты және сенімді автопарк. Тиеу-түсіру, құрылыс материалдарын көтеру, пәтер мен кеңсе көшіру, жиһаз жинау және кез келген біліктілігі жоқ жұмысты орындаймыз. Қолма-қол және қолма-қолсыз есеп айырысу бар.',
       'hero.ctaPrimary': 'Бригада таңдау',
@@ -163,6 +164,7 @@
       'extra.packing': 'Қаптаушылар және заттарды қаптау',
       'extra.lift': 'Құрылыс материалдарын көтеру / қосалқы жұмыстар',
       'extra.rigging': 'Ауыр жабдық / такелаж',
+      'extra.intercity': 'Қалааралық тасымал (Қазақстан бойынша)',
       'services.title': 'Қызметтер мен жұмыс бағыттары',
       'services.subtitle': 'Делдалсыз тікелей жұмыс істейміз. Кез келген тапсырмаға бригада мен көлік таңдаймыз.',
       'services.colService': 'Қызмет',
@@ -177,9 +179,9 @@
       'svc.furniture.title': 'Жиһазшылар мен қаптаушылар',
       'svc.furniture.tag': 'Өз құралдарымен',
       'svc.furniture.desc': 'Жиһазды кәсіби бөлшектеу және жинау, техника, айна мен нәзік заттарды ұқыпты қаптау.',
-      'svc.cargo.title': 'Жүк тасымалдау және такелаж',
-      'svc.cargo.tag': 'Кез келген тоннаж',
-      'svc.cargo.desc': 'Газель және 3–5 тонналық фургондар беру, сейфтер, пианино, сауда және өндіріс жабдықтарын тасымалдау.',
+      'svc.cargo.title': 'Жүк тасымалы (қала, қалааралық) және такелаж',
+      'svc.cargo.tag': 'Алматы және бүкіл Қазақстан бойынша',
+      'svc.cargo.desc': 'Алматы бойынша және қалааралық бағытта Газель мен 3–5 тонналық фургондар беру, сейфтер, пианино және жабдық тасымалдау.',
       'svc.unskilled.title': 'Кез келген біліктілігі жоқ жұмыс',
       'svc.unskilled.tag': 'Нысанға жұмысшылар',
       'svc.unskilled.desc': 'Біздің жігіттер кез келген қосалқы жұмысты орындауға дайын: аумақты тазалау, қойма жинау, демонтаж, ауыр зат тасу.',
@@ -187,7 +189,7 @@
       'svc.debris.tag': 'Тиеуімен бірге',
       'svc.debris.desc': 'Қаптарға жинау, қабаттан түсіру және құрылыс, тұрмыстық қоқыс пен ескі жиһазды шығару.',
       'fleet.title': 'Алматы бойынша меншікті автопарк',
-      'fleet.subtitle': 'Жиһаз бекіткіштері бар таза фургондар. Көлікті бригадамен бірге береміз.',
+      'fleet.subtitle': 'Алматы және қалааралық бағыттарға арналған жиһаз бекіткіштері бар таза фургондар. Көлікті бригадамен бірге береміз.',
       'fleet.tab.gazel3.name': 'Газель 3 м',
       'fleet.tab.gazel3.meta': '9 м³ · 1,5 т дейін',
       'fleet.tab.gazel4.name': 'Газель 4 м (ұзартылған)',
@@ -239,7 +241,7 @@
       'footer.navTitle': 'Навигация',
       'footer.contactsTitle': 'Байланыс',
       'footer.wa': 'WhatsApp кеңес',
-      'footer.city': 'Алматы қ., тәулік бойы шығу',
+      'footer.city': 'Алматы қ. және ҚР бойынша қалааралық, 24/7',
       'footer.copy': '© 2026 Бригада Алматы',
       'footer.pay': 'Қолма-қол және қолма-қолсыз есеп · 24/7 жұмыс істейміз',
       'mobile.call': 'Қоңырау шалу',
@@ -316,12 +318,12 @@
   };
 
   const PRESETS = {
-    movers: { movers: 2, vehicle: 'none', assembly: false, packing: false, lift: true, rigging: false },
-    apartment: { movers: 3, vehicle: 'gazel4', assembly: true, packing: true, lift: false, rigging: false },
-    assembly: { movers: 2, vehicle: 'none', assembly: true, packing: true, lift: false, rigging: false },
-    rigging: { movers: 4, vehicle: 'gazel3', assembly: false, packing: false, lift: false, rigging: true },
-    unskilled: { movers: 2, vehicle: 'none', assembly: false, packing: false, lift: true, rigging: false },
-    debris: { movers: 2, vehicle: 'gazel3', assembly: false, packing: false, lift: true, rigging: false }
+    movers: { movers: 2, vehicle: 'none', assembly: false, packing: false, lift: true, rigging: false, intercity: false },
+    apartment: { movers: 3, vehicle: 'gazel4', assembly: true, packing: true, lift: false, rigging: false, intercity: false },
+    assembly: { movers: 2, vehicle: 'none', assembly: true, packing: true, lift: false, rigging: false, intercity: false },
+    rigging: { movers: 4, vehicle: 'gazel3', assembly: false, packing: false, lift: false, rigging: true, intercity: false },
+    unskilled: { movers: 2, vehicle: 'none', assembly: false, packing: false, lift: true, rigging: false, intercity: false },
+    debris: { movers: 2, vehicle: 'gazel3', assembly: false, packing: false, lift: true, rigging: false, intercity: false }
   };
 
   let currentLang = localStorage.getItem('lang') === 'kk' ? 'kk' : 'ru';
@@ -334,6 +336,7 @@
   const optPacking = document.getElementById('optPacking');
   const optLift = document.getElementById('optLift');
   const optRigging = document.getElementById('optRigging');
+  const optIntercity = document.getElementById('optIntercity');
   const breakdownEl = document.getElementById('summaryBreakdown');
   const waBuilderLink = document.getElementById('waBuilderLink');
   const calcForm = document.getElementById('calcForm');
@@ -391,6 +394,7 @@
     if (optPacking.checked) extras.push(dict['extra.packing']);
     if (optLift.checked) extras.push(dict['extra.lift']);
     if (optRigging.checked) extras.push(dict['extra.rigging']);
+    if (optIntercity.checked) extras.push(dict['extra.intercity']);
 
     const summaryText = extras.length > 0 ? `${parts.join(' · ')} · ${extras.join(', ')}` : parts.join(' · ');
     breakdownEl.textContent = summaryText;
@@ -463,7 +467,7 @@
     bookingStatus.classList.remove('is-error');
   };
 
-  [moversRange, optAssembly, optPacking, optLift, optRigging].forEach((el) => {
+  [moversRange, optAssembly, optPacking, optLift, optRigging, optIntercity].forEach((el) => {
     el.addEventListener('input', updateRequestSummary);
     el.addEventListener('change', updateRequestSummary);
   });
@@ -483,6 +487,7 @@
       optPacking.checked = preset.packing;
       optLift.checked = preset.lift;
       optRigging.checked = preset.rigging;
+      optIntercity.checked = preset.intercity;
       updateRequestSummary();
       document.getElementById('calculator').scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
