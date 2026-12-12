@@ -26,7 +26,6 @@
       'hero.fact3Value': 'Наличные, Kaspi, безнал',
       'builder.title': 'Подбор бригады под задачу',
       'builder.moversLabel': 'Сколько нужно грузчиков',
-      'builder.hoursLabel': 'Ориентировочное время',
       'builder.vehicleLabel': 'Транспорт',
       'builder.extrasLabel': 'Какие задачи нужно выполнить',
       'builder.summaryLabel': 'Стоимость работ',
@@ -149,7 +148,6 @@
       'hero.fact3Value': 'Қолма-қол, Kaspi, аударым',
       'builder.title': 'Тапсырмаға сай бригада таңдау',
       'builder.moversLabel': 'Қанша жүк тиеуші керек',
-      'builder.hoursLabel': 'Шамамен уақыты',
       'builder.vehicleLabel': 'Көлік',
       'builder.extrasLabel': 'Қандай жұмыстар орындалады',
       'builder.summaryLabel': 'Жұмыс құны',
@@ -318,12 +316,12 @@
   };
 
   const PRESETS = {
-    movers: { movers: 2, hours: 2, vehicle: 'none', assembly: false, packing: false, lift: true, rigging: false },
-    apartment: { movers: 3, hours: 3, vehicle: 'gazel4', assembly: true, packing: true, lift: false, rigging: false },
-    assembly: { movers: 2, hours: 2, vehicle: 'none', assembly: true, packing: true, lift: false, rigging: false },
-    rigging: { movers: 4, hours: 2, vehicle: 'gazel3', assembly: false, packing: false, lift: false, rigging: true },
-    unskilled: { movers: 2, hours: 4, vehicle: 'none', assembly: false, packing: false, lift: true, rigging: false },
-    debris: { movers: 2, hours: 2, vehicle: 'gazel3', assembly: false, packing: false, lift: true, rigging: false }
+    movers: { movers: 2, vehicle: 'none', assembly: false, packing: false, lift: true, rigging: false },
+    apartment: { movers: 3, vehicle: 'gazel4', assembly: true, packing: true, lift: false, rigging: false },
+    assembly: { movers: 2, vehicle: 'none', assembly: true, packing: true, lift: false, rigging: false },
+    rigging: { movers: 4, vehicle: 'gazel3', assembly: false, packing: false, lift: false, rigging: true },
+    unskilled: { movers: 2, vehicle: 'none', assembly: false, packing: false, lift: true, rigging: false },
+    debris: { movers: 2, vehicle: 'gazel3', assembly: false, packing: false, lift: true, rigging: false }
   };
 
   let currentLang = localStorage.getItem('lang') === 'kk' ? 'kk' : 'ru';
@@ -331,9 +329,7 @@
   let currentFleetKey = 'gazel3';
 
   const moversRange = document.getElementById('moversRange');
-  const hoursRange = document.getElementById('hoursRange');
   const moversValue = document.getElementById('moversValue');
-  const hoursValue = document.getElementById('hoursValue');
   const optAssembly = document.getElementById('optAssembly');
   const optPacking = document.getElementById('optPacking');
   const optLift = document.getElementById('optLift');
@@ -372,11 +368,6 @@
     return pluralizeRu(n, 'грузчик', 'грузчика', 'грузчиков');
   };
 
-  const formatHours = (h) => {
-    if (currentLang === 'kk') return `${h} сағат`;
-    return pluralizeRu(h, 'час', 'часа', 'часов');
-  };
-
   const getSelectedVehicle = () => {
     const checked = document.querySelector('input[name="vehicle"]:checked');
     return checked ? checked.value : 'none';
@@ -384,17 +375,14 @@
 
   const updateRequestSummary = () => {
     const movers = Number(moversRange.value);
-    const hours = Number(hoursRange.value);
     const vehicleKey = getSelectedVehicle();
     const dict = TRANSLATIONS[currentLang];
 
     moversValue.textContent = formatMovers(movers);
-    hoursValue.textContent = formatHours(hours);
 
     const vehicleLabel = dict[`vehicle.${vehicleKey}`] || dict['vehicle.none'];
     const parts = [
       formatMoversShort(movers),
-      currentLang === 'kk' ? `~${hours} сағ` : `~${hours} ч`,
       vehicleLabel.toLowerCase()
     ];
 
@@ -475,7 +463,7 @@
     bookingStatus.classList.remove('is-error');
   };
 
-  [moversRange, hoursRange, optAssembly, optPacking, optLift, optRigging].forEach((el) => {
+  [moversRange, optAssembly, optPacking, optLift, optRigging].forEach((el) => {
     el.addEventListener('input', updateRequestSummary);
     el.addEventListener('change', updateRequestSummary);
   });
@@ -489,7 +477,6 @@
       const preset = PRESETS[btn.dataset.preset];
       if (!preset) return;
       moversRange.value = String(preset.movers);
-      hoursRange.value = String(preset.hours);
       const radio = document.querySelector(`input[name="vehicle"][value="${preset.vehicle}"]`);
       if (radio) radio.checked = true;
       optAssembly.checked = preset.assembly;
