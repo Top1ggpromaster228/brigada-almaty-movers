@@ -664,7 +664,7 @@ input[type="range"] {
 
 .tariff-row {
   display: grid;
-  grid-template-columns: 1.3fr 1.8fr 0.9fr auto;
+  grid-template-columns: 1.3fr 2fr auto;
   align-items: center;
   gap: 20px;
   padding: 20px 24px;
