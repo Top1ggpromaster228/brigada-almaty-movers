@@ -72,7 +72,8 @@ html = html.replace(
       problems.push(`no Kazakh text for data-i18n="${key}"`);
       return whole;
     }
-    return `${open}${escapeHtml(kk[key])}${close}`;
+    // Non-breaking space before a dash, so a line never starts with "—".
+    return `${open}${escapeHtml(kk[key]).replace(/ —/g, '&nbsp;—')}${close}`;
   }
 );
 
@@ -133,6 +134,13 @@ html = html.replace(/<a href="\.\/" class="ctrl-btn is-active" data-lang="ru"([^
   '<a href="../" class="ctrl-btn" data-lang="ru"$1>');
 html = html.replace(/<a href="kk\/" class="ctrl-btn" data-lang="kk"([^>]*)>/g,
   '<a href="./" class="ctrl-btn is-active" data-lang="kk"$1 aria-current="page">');
+
+// Fonts: Unbounded (the heading font) has no Kazakh letters (ә ғ қ ң ө ұ ү һ), browsers
+// draw them in a fallback serif. The Kazakh page also loads Montserrat, which has them all;
+// styles.css switches headings to it under html:lang(kk) and keeps Unbounded for the logo.
+const FONT_PARAM = 'family=Unbounded:wght@500;600;700';
+if (!html.includes(FONT_PARAM)) problems.push('Google Fonts link changed: update FONT_PARAM in build-kk.js');
+html = html.replace(FONT_PARAM, `${FONT_PARAM}&family=Montserrat:wght@600;700;800`);
 
 // Asset paths: the page lives one folder down
 html = html

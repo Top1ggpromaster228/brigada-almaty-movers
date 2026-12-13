@@ -1447,3 +1447,20 @@ a.ctrl-btn {
   align-items: center;
   text-decoration: none;
 }
+
+/* Kazakh page: Unbounded lacks ә ғ қ ң ө ұ ү һ, so headings switch to Montserrat, which has
+   the full Kazakh alphabet (loaded only on /kk/). The logo has no such letters and stays. */
+html:lang(kk) {
+  --font-display: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html:lang(kk) h1,
+html:lang(kk) h2,
+html:lang(kk) h3,
+html:lang(kk) h4 {
+  font-weight: 700; /* Montserrat 700 matches the weight of Unbounded 600 */
+}
+
+html:lang(kk) .brand {
+  font-family: 'Unbounded', -apple-system, BlinkMacSystemFont, sans-serif;
+}
