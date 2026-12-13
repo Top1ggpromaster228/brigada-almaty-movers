@@ -1147,3 +1147,303 @@ input[type="range"] {
     transition: none;
   }
 }
+
+/* "Без машины" + 5 vehicles = a clean 3×2 grid */
+.vehicle-pills {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.vehicle-pills .pill-option span {
+  padding-left: 6px;
+  padding-right: 6px;
+  white-space: nowrap;
+}
+
+/* Keep anchor targets (#calculator, #services…) clear of the sticky header */
+main [id] {
+  scroll-margin-top: 88px;
+}
+
+/* Works gallery */
+.works-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.work-open {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-surface);
+  cursor: zoom-in;
+  font: inherit;
+  text-align: left;
+}
+
+.work-open img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.work-open:hover img {
+  transform: scale(1.04);
+}
+
+.work-open:focus-visible {
+  outline: 3px solid var(--accent-primary);
+  outline-offset: 3px;
+}
+
+.work-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 48px 16px 16px;
+  background: linear-gradient(to top, rgba(10, 13, 17, 0.85), rgba(10, 13, 17, 0));
+  color: #fff;
+}
+
+.work-tag {
+  align-self: flex-start;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.work-title {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Lightbox */
+.lightbox {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: min(92vw, 720px);
+  max-height: 92vh;
+  overflow: visible;
+}
+
+.lightbox::backdrop {
+  background: rgba(10, 13, 17, 0.88);
+}
+
+.lightbox img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(92vh - 48px);
+  margin: 0 auto;
+  border-radius: var(--radius-md);
+}
+
+.lightbox-caption {
+  margin: 12px 0 0;
+  color: #fff;
+  text-align: center;
+  font-weight: 600;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #14191F;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .works-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Phones: a swipeable strip instead of a tall stack of photos */
+@media (max-width: 640px) {
+  .works-grid {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin: 0 -16px;
+    padding: 0 16px 8px;
+    scrollbar-width: none;
+  }
+
+  .works-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .work-item {
+    flex: 0 0 72%;
+    scroll-snap-align: start;
+    scroll-margin-left: 16px;
+  }
+
+  .lightbox-close {
+    top: 8px;
+    right: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-open img {
+    transition: none;
+  }
+}
+
+/* Fleet: dispatch badge, to-scale scheme, feature chips */
+.fleet-dispatch {
+  flex-shrink: 0;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--badge-bg);
+  color: var(--accent-olive);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.fleet-scheme {
+  margin: 0 0 20px;
+  padding: 16px 16px 10px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+}
+
+.fleet-scheme svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.fleet-scheme figcaption {
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+.t-ground { stroke: var(--border-strong); stroke-width: 2; }
+.t-chassis { fill: var(--ink-secondary); }
+.t-cab { fill: var(--ink-primary); }
+.t-window { fill: var(--bg-alt); opacity: 0.85; }
+.t-box { fill: var(--accent-primary); }
+.t-volume { fill: var(--accent-contrast); font-family: var(--font-display); font-size: 30px; font-weight: 600; }
+.t-wheel { fill: var(--ink-primary); stroke: var(--bg-canvas); stroke-width: 3; }
+.t-hub { fill: var(--border-strong); }
+.t-liftgate { fill: var(--accent-olive); }
+.t-liftgate-arm { stroke: var(--accent-olive); stroke-width: 4; }
+.t-person { fill: var(--ink-muted); }
+
+.fleet-features {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fleet-features li {
+  padding: 5px 10px;
+  border: 1px solid var(--border-hairline);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  color: var(--ink-secondary);
+}
+
+.fleet-features li.is-highlight {
+  border-color: var(--accent-olive);
+  background: var(--badge-bg);
+  color: var(--accent-olive);
+  font-weight: 600;
+}
+
+.fleet-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.fleet-tab:focus-visible,
+.fleet-detail:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+/* Below desktop the vehicle list becomes a swipeable row above the details */
+@media (max-width: 1024px) {
+  .fleet-tabs {
+    flex-direction: row;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+
+  .fleet-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .fleet-tab {
+    flex: 0 0 auto;
+    max-width: 240px;
+    scroll-snap-align: start;
+  }
+
+  .fleet-tab.is-active {
+    box-shadow: inset 0 -3px 0 var(--accent-primary);
+  }
+}
+
+@media (max-width: 640px) {
+  .fleet-tabs {
+    margin: 0 -16px;
+    padding: 0 16px 4px;
+    scroll-padding-inline: 16px;
+  }
+
+  .fleet-specs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .fleet-scheme {
+    padding: 10px 10px 8px;
+  }
+
+  .fleet-actions .btn {
+    width: 100%;
+  }
+}
+
+/* RU/KZ are links to /, /kk/ now: keep them looking like the old toggle buttons */
+a.ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
